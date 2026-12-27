@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+ 
+/* Main Page */
+ 
+.auth-page {
+    display: flex;
+    min-height: 100vh;
+}
+ 
+/* Left Side */
+ 
+.auth-left {
+    width: 55%;
+    background: #57230f;
+    color: white;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+ 
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 45px;
+}
+ 
+.logo span {
+    color: orangered;
+}
+ 
+.logo img {
+    width: 25px;
+    vertical-align: middle;
+}
+ 
+.auth-left h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+ 
+.auth-left p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+ 
+.feature-list {
+    list-style: none;
+}
+ 
+.feature-list li {
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+ 
+.feature-list .icon {
+    margin-right: 10px;
+}
+ 
+/* Right Side */
+ 
+.auth-right {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+ 
+/* Role Card */
+ 
+.auth-card {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #ddd;
+}
+ 
+.auth-card h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+ 
+.sub {
+    color: gray;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+ 
+/* Role Option */
+ 
+.role-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #ddd;
+    padding: 15px 12px;
+    border-radius: 7px;
+    margin-bottom: 12px;
+}
+ 
+.role-option:first-of-type {
+    border-color: orangered;
+}
+ 
+.role-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+ 
+.icon-customer {
+    background: #e8eaff;
+}
+ 
+.icon-admin {
+    background: #fff0df;
+}
+ 
+.icon-kitchen {
+    background: #dcfce7;
+}
+ 
+/* Role Text */
+ 
+.role-text {
+    flex: 1;
+}
+ 
+.role-text h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+ 
+.role-text p {
+    font-size: 11px;
+    color: gray;
+}
+ 
+/* Role Buttons */
+ 
+.role-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+ 
+.btn {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+ 
+.btn-primary {
+    background: orangered;
+    color: white;
+    border: 1px solid orangered;
+}
+ 
+.btn-primary:hover {
+    background: #e63e00;
+}
+ 
+.btn-outline {
+    background: white;
+    color: #333;
+    border: 1px solid #ddd;
+}
+ 
+.btn-outline:hover {
+    border-color: orangered;
+    color: orangered;
+}
+ 
+/* Back Home */
+ 
+.back-home {
+    display: inline-block;
+    margin-top: 10px;
+    color: gray;
+    text-decoration: none;
+    font-size: 13px;
+}
+ 
+.back-home:hover {
+    color: orangered;
+}
+ 
+/* Responsive */
+ 
+@media (max-width: 768px) {
+ 
+    .auth-page {
+        flex-direction: column;
+    }
+ 
+    .auth-left,
+    .auth-right {
+        width: 100%;
+    }
+ 
+    .auth-left {
+        padding: 35px;
+    }
+ 
+    .auth-left h1 {
+        font-size: 27px;
+    }
+ 
+    .auth-right {
+        padding: 25px 15px;
+    }
+ 
+    .auth-card {
+        max-width: 100%;
+    }
+}
